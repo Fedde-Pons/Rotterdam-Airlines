@@ -417,3 +417,5 @@ FodyWeavers.xsd
 *.msm
 *.msp
 VerificationTesting.cs
+# macOS
+.DS_Store
